@@ -1,5 +1,7 @@
 # Country Preferred – Browser-Erweiterung
 
+![Country Preferred – dein Land steht immer ganz oben](assets/readme-banner.png)
+
 **Version 1.5.0**
 
 Verschiebt dein bevorzugtes Land automatisch an die erste Stelle von Länder-Dropdowns auf jeder Webseite.
