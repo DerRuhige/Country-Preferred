@@ -1,5 +1,7 @@
 # Country Preferred – Browser-Erweiterung
 
+[English](README.en.md) · **Deutsch**
+
 ![Country Preferred – dein Land steht immer ganz oben](assets/readme-banner.png)
 
 **Version 1.5.0**
@@ -160,6 +162,8 @@ Der Content Script bewertet jedes `<select>`-Element mit einem **Score-System**:
 | 50–300 Optionen (typischer Länder-Bereich) | +20 |
 | >65 % der Optionen haben ISO-2/3-Werte | +40 |
 | >50 % der Optionen sind bekannte Ländernamen | +35 |
+| Überwiegend Vorwahlen **und** Ländernamen (Telefon-Vorwahlliste) | +40 |
+| Überwiegend Vorwahlen **und** telefonartiger Name (`phone`, `tel`, `prefix`, …) | +50 |
 
 Ab einem Score von **45** wird das Element als Länder-Dropdown behandelt.
 
@@ -183,7 +187,7 @@ Ab einem Score von **45** wird das Element als Länder-Dropdown behandelt.
 | Brave | ✅ |
 | Opera 74+ | ✅ |
 | Vivaldi | ✅ |
-| Firefox 140+ / Android 142+ | ✅ (siehe unten) |
+| Firefox 140+ / Android 142+ | ✅ (siehe oben) |
 | Safari 14+ (macOS/iOS) | ✅ via Xcode-Konvertierung |
 
 ---
