@@ -1,6 +1,6 @@
 # Country Preferred – Browser-Erweiterung
 
-**Version 1.3.0**
+**Version 1.5.0**
 
 Verschiebt dein bevorzugtes Land automatisch an die erste Stelle von Länder-Dropdowns auf jeder Webseite.
 
@@ -12,6 +12,7 @@ Verschiebt dein bevorzugtes Land automatisch an die erste Stelle von Länder-Dro
 - **Mehrsprachige Oberfläche** mit automatischer Spracherkennung
 - Erkennt **native `<select>`-Elemente** sowie **Select2** und **Choices.js**
 - **Echte Umsortierung** auch bei React-Select & anderen Custom-Dropdowns (nicht nur Hervorhebung)
+- **Telefon-Vorwahl-Dropdowns** (`Austria (+43)`) werden ebenfalls erkannt
 - **Visueller Trenner** zwischen bevorzugten Ländern und der restlichen Liste
 - **MutationObserver** für dynamisch nachgeladene Formulare und SPAs
 - Bis zu **5 bevorzugte Länder** mit Prioritätsreihenfolge
@@ -25,6 +26,22 @@ Verschiebt dein bevorzugtes Land automatisch an die erste Stelle von Länder-Dro
 ---
 
 ## Changelog
+
+**1.5.0**
+- **Telefon-Vorwahl-Dropdowns** werden erkannt und umsortiert: `Austria (+43)`, `🇦🇹 Austria +43`, `AT +43` sowie reine Vorwahllisten (`+43`), sofern das Feld als Telefon-Feld erkennbar ist
+- Eindeutige Vorwahlen dienen als Fallback; mehrfach vergebene (+1, +44, +7 …) werden nie zur Zuordnung verwendet
+- Gilt auch für Custom-Dropdowns (React-Select etc.)
+- Neue Datei `data/dialcodes.js` (ISO-2 → Vorwahl)
+
+**1.4.0**
+- **Firefox-Unterstützung** (Firefox 140+ / Firefox für Android 142+): Manifest mit `browser_specific_settings` und Event-Page-Hintergrundskript
+- Fix: Bei Custom-Dropdowns (React-Select etc.) stand die Reihenfolge der bevorzugten Länder verkehrt herum
+- Fix: Beim Ändern der bevorzugten Länder verschwanden die zuvor bevorzugten Länder aus nativen Dropdowns; die Originaleinträge bleiben jetzt erhalten
+- Fix: Nach dem Ausschalten werden Dropdowns wieder zurückgesetzt; Einschalten wirkt auch ohne Neuladen der Seite
+- Stabilität: ein einziger MutationObserver pro `<select>` (keine sich gegenseitig auslösenden Observer mehr)
+- Fix: Blacklist-Muster mit Sonderzeichen (z. B. `(`, `+`) führen nicht mehr zu Fehlern
+- Fix: Select2/Choices-Felder werden nur noch umsortiert, wenn sie wirklich Länderlisten sind
+- Fix: Platzhalter-Erkennung (`-- Select --`) greift nur noch am Textanfang
 
 **1.3.0**
 - Mehrsprachige Oberfläche (EN, DE, FR, ES, IT, PT, NL, PL) – Sprache wird automatisch aus der Browsersprache gewählt, Fallback Englisch
@@ -70,6 +87,14 @@ zip -r country-preferred.zip country-preferred/
 
 ---
 
+## Installation (Firefox)
+
+Temporär zum Testen: `about:debugging#/runtime/this-firefox` → **„Temporäres Add-on laden…"** → `manifest.json` auswählen.
+
+Für die Veröffentlichung auf [addons.mozilla.org](https://addons.mozilla.org/developers/): ZIP des Ordnerinhalts hochladen (`manifest.json` direkt im ZIP-Root). Die Add-on-ID in `manifest.json` (`browser_specific_settings.gecko.id`) ist ein Platzhalter und sollte vor dem ersten Upload angepasst werden.
+
+---
+
 ## Installation (Safari – macOS/iOS)
 
 Voraussetzung: **Xcode** (kostenlos im App Store)
@@ -109,7 +134,8 @@ country-preferred/
 ├── options.html / .js / .css   Einstellungsseite
 ├── popup.html / .js / .css     Toolbar-Popup
 ├── data/
-│   └── countries.js       249 Länder mit ISO-Codes & Namen (DE/EN)
+│   ├── countries.js       249 Länder mit ISO-Codes & Namen (DE/EN)
+│   └── dialcodes.js       Telefon-Vorwahlen pro Land
 ├── icons/
 │   ├── icon16.png
 │   ├── icon32.png
@@ -155,7 +181,7 @@ Ab einem Score von **45** wird das Element als Länder-Dropdown behandelt.
 | Brave | ✅ |
 | Opera 74+ | ✅ |
 | Vivaldi | ✅ |
-| Firefox | ⚠️ MV3 in Beta (MV2-Port möglich) |
+| Firefox 140+ / Android 142+ | ✅ (siehe unten) |
 | Safari 14+ (macOS/iOS) | ✅ via Xcode-Konvertierung |
 
 ---

@@ -114,13 +114,19 @@
     "message": "Supported"
   },
   "compatFirefox": {
-    "message": "Not supported yet"
+    "message": "Supported (version 140+)"
   },
   "compatSafari": {
     "message": "Via Xcode conversion"
   },
   "changelogTitle": {
     "message": "Changelog"
+  },
+  "cl150": {
+    "message": "Phone prefix dropdowns (e.g. Austria (+43)) are recognized and reordered"
+  },
+  "cl140": {
+    "message": "Firefox support, fixes for ordering and for changing preferred countries"
   },
   "cl130": {
     "message": "Multilingual interface with automatic language detection, recognizes country dropdowns in many languages"

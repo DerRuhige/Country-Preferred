@@ -114,13 +114,19 @@
     "message": "Supportato"
   },
   "compatFirefox": {
-    "message": "Non ancora supportato"
+    "message": "Supportato (dalla versione 140)"
   },
   "compatSafari": {
     "message": "Tramite conversione Xcode"
   },
   "changelogTitle": {
     "message": "Cronologia modifiche"
+  },
+  "cl150": {
+    "message": "I menu dei prefissi telefonici (es. Austria (+43)) vengono riconosciuti e riordinati"
+  },
+  "cl140": {
+    "message": "Supporto per Firefox, correzioni all'ordine e alla modifica dei paesi preferiti"
   },
   "cl130": {
     "message": "Interfaccia multilingue con rilevamento automatico della lingua, riconosce menu dei paesi in molte lingue"

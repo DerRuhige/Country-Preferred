@@ -114,13 +114,19 @@
     "message": "Ondersteund"
   },
   "compatFirefox": {
-    "message": "Nog niet ondersteund"
+    "message": "Ondersteund (vanaf versie 140)"
   },
   "compatSafari": {
     "message": "Via Xcode-conversie"
   },
   "changelogTitle": {
     "message": "Wijzigingslogboek"
+  },
+  "cl150": {
+    "message": "Keuzelijsten met landnummers (bijv. Oostenrijk (+43)) worden herkend en herschikt"
+  },
+  "cl140": {
+    "message": "Ondersteuning voor Firefox, oplossingen voor de volgorde en het wijzigen van voorkeurslanden"
   },
   "cl130": {
     "message": "Meertalige interface met automatische taaldetectie, herkent landenkeuzelijsten in vele talen"

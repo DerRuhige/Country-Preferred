@@ -114,13 +114,19 @@
     "message": "Compatível"
   },
   "compatFirefox": {
-    "message": "Ainda não compatível"
+    "message": "Compatível (versão 140 ou superior)"
   },
   "compatSafari": {
     "message": "Via conversão no Xcode"
   },
   "changelogTitle": {
     "message": "Histórico de alterações"
+  },
+  "cl150": {
+    "message": "Listas de códigos telefônicos (ex.: Áustria (+43)) são reconhecidas e reordenadas"
+  },
+  "cl140": {
+    "message": "Compatibilidade com Firefox, correções na ordem e na troca dos países preferidos"
   },
   "cl130": {
     "message": "Interface multilíngue com detecção automática de idioma, reconhece listas de países em vários idiomas"

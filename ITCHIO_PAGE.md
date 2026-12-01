@@ -13,11 +13,14 @@ Pick your country once. Never search for it again.
 - **Works everywhere** – on any website with a country selector
 - **Up to 5 preferred countries** in your own priority order (drag to reorder)
 - **Real reordering**, not just highlighting – works with normal dropdowns as well as Select2, Choices.js, React-Select and other custom dropdowns
+- **Phone number fields too** – country code dropdowns like "Austria (+43)" are reordered as well
 - **Clear separator line** between your favourites and the rest of the list
 - **Works on dynamic pages** – forms that load later or single-page apps are detected automatically
 - **249 countries** – search by English or German name, or by ISO code (e.g. "Austria", "Österreich", "AT", "AUT")
 - **Site blacklist** – turn it off for specific websites
 - **Import / export** your settings as JSON
+- **Multilingual** – interface in English, German, French, Spanish, Italian, Portuguese, Dutch and Polish; recognizes country lists in many more languages
+- **Chrome, Edge, Brave, Opera, Vivaldi, Firefox and Safari**
 - **Dark mode** – follows your system setting
 - **Accessible interface** – high contrast, visible focus rings, keyboard friendly
 
@@ -36,7 +39,7 @@ Pick your country once. Never search for it again.
 
 ## Installation
 
-Download **country-preferred-v1.2.0.zip** below and **unzip it** first. You will get a folder that contains `manifest.json` — that is the folder you select during installation.
+Download **country-preferred-v1.5.0.zip** below and **unzip it** first. You will get a folder that contains `manifest.json` — that is the folder you select during installation.
 
 > **Keep the folder!** The browser loads the extension from that folder. If you delete or move it, the extension stops working. Put it somewhere permanent, e.g. `Documents/Extensions/country-preferred`.
 
@@ -98,7 +101,15 @@ Google Chrome for Android **does not support extensions**. You need an Android b
 
 ### Firefox
 
-Not officially supported yet. Firefox only installs unsigned extensions temporarily (they disappear after a restart). A Firefox version is planned.
+Supported from **Firefox 140** (desktop) and **Firefox for Android 142**.
+
+Firefox only installs extensions permanently once they are signed by Mozilla. Until Country Preferred is available on addons.mozilla.org, you can try it temporarily:
+
+1. Unzip the download.
+2. Type `about:debugging#/runtime/this-firefox` into the address bar.
+3. Click **Load Temporary Add-on…** and select the `manifest.json` file in the folder.
+
+*Temporary add-ons are removed when Firefox restarts – repeat the steps after each restart.*
 
 ---
 
@@ -115,6 +126,21 @@ That's it. From now on your country appears at the top of every country dropdown
 ---
 
 ## Changelog
+
+**1.5.0**
+- Phone number country code dropdowns ("Austria (+43)", "+43") are recognized and reordered
+
+**1.4.0**
+- Firefox support
+- Fixed: preferred countries in custom dropdowns appeared in reverse order
+- Fixed: after changing your preferred countries, the old ones could disappear from dropdowns
+- Fixed: switching the extension off now restores the original order immediately
+- Fixed: Select2 / Choices.js fields that are not country lists are no longer touched
+
+**1.3.0**
+- Interface in 8 languages, chosen automatically from your browser language
+- Country names shown in your language
+- Country dropdowns are recognized on websites in many more languages
 
 **1.2.0**
 - Custom dropdowns (React-Select etc.) are now truly reordered instead of just highlighted

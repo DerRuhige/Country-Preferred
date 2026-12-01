@@ -114,13 +114,19 @@
     "message": "Unterstützt"
   },
   "compatFirefox": {
-    "message": "Noch nicht unterstützt"
+    "message": "Unterstützt (ab Version 140)"
   },
   "compatSafari": {
     "message": "Über Xcode-Konvertierung"
   },
   "changelogTitle": {
     "message": "Änderungsverlauf"
+  },
+  "cl150": {
+    "message": "Telefon-Vorwahl-Dropdowns (z. B. Österreich (+43)) werden erkannt und umsortiert"
+  },
+  "cl140": {
+    "message": "Firefox-Unterstützung, Fehlerbehebungen bei der Reihenfolge und beim Ändern der bevorzugten Länder"
   },
   "cl130": {
     "message": "Mehrsprachige Oberfläche mit automatischer Spracherkennung, erkennt Länder-Dropdowns in vielen Sprachen"

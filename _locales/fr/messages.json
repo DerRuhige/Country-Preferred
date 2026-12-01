@@ -114,13 +114,19 @@
     "message": "Pris en charge"
   },
   "compatFirefox": {
-    "message": "Pas encore pris en charge"
+    "message": "Pris en charge (version 140+)"
   },
   "compatSafari": {
     "message": "Via conversion Xcode"
   },
   "changelogTitle": {
     "message": "Historique des versions"
+  },
+  "cl150": {
+    "message": "Les listes d'indicatifs téléphoniques (ex. Autriche (+43)) sont reconnues et réorganisées"
+  },
+  "cl140": {
+    "message": "Prise en charge de Firefox, corrections de l'ordre et du changement des pays préférés"
   },
   "cl130": {
     "message": "Interface multilingue avec détection automatique de la langue, reconnaît les listes de pays dans de nombreuses langues"

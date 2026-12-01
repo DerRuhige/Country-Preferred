@@ -114,13 +114,19 @@
     "message": "Obsługiwane"
   },
   "compatFirefox": {
-    "message": "Jeszcze nieobsługiwane"
+    "message": "Obsługiwane (od wersji 140)"
   },
   "compatSafari": {
     "message": "Przez konwersję w Xcode"
   },
   "changelogTitle": {
     "message": "Historia zmian"
+  },
+  "cl150": {
+    "message": "Listy numerów kierunkowych (np. Austria (+43)) są rozpoznawane i przestawiane"
+  },
+  "cl140": {
+    "message": "Obsługa Firefoksa, poprawki kolejności i zmiany preferowanych krajów"
   },
   "cl130": {
     "message": "Wielojęzyczny interfejs z automatycznym wykrywaniem języka, rozpoznaje listy krajów w wielu językach"
